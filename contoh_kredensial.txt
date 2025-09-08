@@ -1,0 +1,4 @@
+# Contoh file kredensial untuk pengujian
+example.com:admin:password123
+test.com:user:pass123
+demo-site.com:administrator:admin123

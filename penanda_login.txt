@@ -1,0 +1,16 @@
+login.php
+admin/login.php
+admin/index.php
+wp-login.php
+admin
+login
+wp-admin
+admin/admin.php
+auth
+auth.php
+login/login.php
+user/login
+dashboard
+panel
+cpanel
+webadmin
